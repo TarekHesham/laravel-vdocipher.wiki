@@ -1,3 +1,5 @@
+# 📈 Viewer-Based Analytics
+
 Track how each user interacts with your videos by linking the OTP to a `userId`.
 
 ## 🧑‍💻 Basic Usage

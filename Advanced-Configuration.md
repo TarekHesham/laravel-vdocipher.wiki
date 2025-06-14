@@ -19,10 +19,10 @@ VdoCipher::setBaseUrl('https://your-api.vdocipher.com');
 ```php
 VdoCipher::setWatermarks([
     [
-        'type' => 'rtext',
-        'text' => 'Dynamic Watermark',
+        'type'  => 'rtext',
+        'text'  => 'Dynamic Watermark',
         'alpha' => '0.6',
-        'size' => '20',
+        'size'  => '20',
     ]
 ]);
 ```

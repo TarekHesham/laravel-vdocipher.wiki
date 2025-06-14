@@ -21,3 +21,12 @@ VDOCIPHER_OTP_TTL=300
 ```
 
 > You can also customize watermarks inside config/vdocipher.php.
+
+---
+
+## ✅ Ready to Go!
+
+Start using the VdoCipher facade to call methods like:
+```php
+$otp = VdoCipher::getOtp('video_id');
+```

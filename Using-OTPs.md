@@ -1,3 +1,5 @@
+# 🔐 Using OTPs
+
 OTPs are temporary keys that allow secure playback of your videos.
 
 ## 🎯 Generate Playback OTP
